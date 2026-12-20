@@ -1,22 +1,22 @@
 [
     {
-        "merged": "com.example.minimaltasks.app-debug-59:/xml_daily_tick_widget_info.xml.flat",
-        "source": "com.example.minimaltasks.app-main-61:/xml/daily_tick_widget_info.xml"
+        "merged": "com.example.minimaltasks.app-debug-67:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.minimaltasks.app-main-69:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "com.example.minimaltasks.app-debug-59:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "com.example.minimaltasks.app-main-61:/drawable/ic_launcher_foreground.xml"
+        "merged": "com.example.minimaltasks.app-debug-67:/xml_daily_tick_widget_info.xml.flat",
+        "source": "com.example.minimaltasks.app-main-69:/xml/daily_tick_widget_info.xml"
     },
     {
-        "merged": "com.example.minimaltasks.app-debug-59:/drawable_ic_launcher_background.xml.flat",
-        "source": "com.example.minimaltasks.app-main-61:/drawable/ic_launcher_background.xml"
+        "merged": "com.example.minimaltasks.app-debug-67:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.minimaltasks.app-main-69:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "com.example.minimaltasks.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "com.example.minimaltasks.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "com.example.minimaltasks.app-debug-67:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.minimaltasks.app-main-69:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "com.example.minimaltasks.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.example.minimaltasks.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "com.example.minimaltasks.app-debug-67:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.minimaltasks.app-main-69:/mipmap-anydpi-v26/ic_launcher_round.xml"
     }
 ]

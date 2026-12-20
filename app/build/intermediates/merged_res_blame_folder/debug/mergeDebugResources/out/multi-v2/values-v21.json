@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.minimaltasks.app-mergeDebugResources-57:/values-v21/values-v21.xml",
+            "outputFile": "com.example.minimaltasks.app-mergeDebugResources-65:/values-v21/values-v21.xml",
             "map": [
                 {
                     "source": "C:\\Users\\xie_x\\.gradle\\caches\\9.6.0\\transforms\\0fef61502be56538db535a46bace14f2\\transformed\\core-1.15.0\\res\\values-v21\\values-v21.xml",

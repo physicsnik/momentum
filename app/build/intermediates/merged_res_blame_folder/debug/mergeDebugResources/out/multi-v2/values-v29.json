@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.minimaltasks.app-mergeDebugResources-57:/values-v29/values-v29.xml",
+            "outputFile": "com.example.minimaltasks.app-mergeDebugResources-65:/values-v29/values-v29.xml",
             "map": [
                 {
                     "source": "C:\\Users\\xie_x\\.gradle\\caches\\9.6.0\\transforms\\a1e6e2258bb103649b69c5b2947ea32f\\transformed\\glance-appwidget-1.1.0\\res\\values-v29\\values-v29.xml",

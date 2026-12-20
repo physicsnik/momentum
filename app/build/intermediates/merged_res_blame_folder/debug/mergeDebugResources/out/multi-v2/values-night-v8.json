@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.minimaltasks.app-mergeDebugResources-57:/values-night-v8/values-night-v8.xml",
+            "outputFile": "com.example.minimaltasks.app-mergeDebugResources-65:/values-night-v8/values-night-v8.xml",
             "map": [
                 {
                     "source": "C:\\Users\\xie_x\\.gradle\\caches\\9.6.0\\transforms\\4b7622ad41cdab3bd46d03afd40a0cd3\\transformed\\glance-1.1.0\\res\\values-night-v8\\values-night-v8.xml",

@@ -11,7 +11,13 @@ anim glance_btn_radio_to_off_mtrl_ring_outer_path_animation
 anim glance_btn_radio_to_on_mtrl_dot_group_animation
 anim glance_btn_radio_to_on_mtrl_ring_outer_animation
 anim glance_btn_radio_to_on_mtrl_ring_outer_path_animation
+attr adSize
+attr adSizes
+attr adUnitId
 attr alpha
+attr buttonSize
+attr circleCrop
+attr colorScheme
 attr font
 attr fontProviderAuthority
 attr fontProviderCerts
@@ -25,9 +31,12 @@ attr fontStyle
 attr fontVariationSettings
 attr fontWeight
 attr glance_isTopLevelLayout
+attr imageAspectRatio
+attr imageAspectRatioAdjust
 attr lStar
 attr nestedScrollViewStyle
 attr queryPatterns
+attr scopeUris
 attr shortcutMatchRequired
 attr ttcIndex
 bool enable_system_alarm_service_default
@@ -37,8 +46,23 @@ bool glance_appwidget_available
 bool workmanager_test_configuration
 color androidx_core_ripple_material_light
 color androidx_core_secondary_text_default_material_light
+color browser_actions_bg_grey
+color browser_actions_divider_color
+color browser_actions_text_color
+color browser_actions_title_color
 color call_notification_answer_color
 color call_notification_decline_color
+color common_google_signin_btn_text_dark
+color common_google_signin_btn_text_dark_default
+color common_google_signin_btn_text_dark_disabled
+color common_google_signin_btn_text_dark_focused
+color common_google_signin_btn_text_dark_pressed
+color common_google_signin_btn_text_light
+color common_google_signin_btn_text_light_default
+color common_google_signin_btn_text_light_disabled
+color common_google_signin_btn_text_light_focused
+color common_google_signin_btn_text_light_pressed
+color common_google_signin_btn_tint
 color glance_colorBackground
 color glance_colorError
 color glance_colorErrorContainer
@@ -83,6 +107,8 @@ color notification_action_color_filter
 color notification_icon_bg_color
 color vector_tint_color
 color vector_tint_theme_color
+dimen browser_actions_context_menu_max_width
+dimen browser_actions_context_menu_min_padding
 dimen compat_button_inset_horizontal_material
 dimen compat_button_inset_vertical_material
 dimen compat_button_padding_horizontal_material
@@ -108,6 +134,28 @@ dimen notification_small_icon_size_as_large
 dimen notification_subtext_size
 dimen notification_top_pad
 dimen notification_top_pad_large_text
+drawable admob_close_button_black_circle_white_cross
+drawable admob_close_button_white_circle_black_cross
+drawable admob_close_button_white_cross
+drawable common_full_open_on_phone
+drawable common_google_signin_btn_icon_dark
+drawable common_google_signin_btn_icon_dark_focused
+drawable common_google_signin_btn_icon_dark_normal
+drawable common_google_signin_btn_icon_dark_normal_background
+drawable common_google_signin_btn_icon_disabled
+drawable common_google_signin_btn_icon_light
+drawable common_google_signin_btn_icon_light_focused
+drawable common_google_signin_btn_icon_light_normal
+drawable common_google_signin_btn_icon_light_normal_background
+drawable common_google_signin_btn_text_dark
+drawable common_google_signin_btn_text_dark_focused
+drawable common_google_signin_btn_text_dark_normal
+drawable common_google_signin_btn_text_dark_normal_background
+drawable common_google_signin_btn_text_disabled
+drawable common_google_signin_btn_text_light
+drawable common_google_signin_btn_text_light_focused
+drawable common_google_signin_btn_text_light_normal
+drawable common_google_signin_btn_text_light_normal_background
 drawable glance_abc_btn_check_material_anim_enabled
 drawable glance_btn_checkbox_checked_mtrl
 drawable glance_btn_checkbox_checked_to_unchecked_mtrl_animation
@@ -137,6 +185,8 @@ drawable glance_switch_thumb_off_to_on
 drawable glance_switch_thumb_on
 drawable glance_switch_thumb_on_to_off
 drawable glance_switch_track
+drawable googleg_disabled_color_18
+drawable googleg_standard_color_18
 drawable ic_call_answer
 drawable ic_call_answer_low
 drawable ic_call_answer_video
@@ -158,6 +208,8 @@ drawable notification_template_icon_bg
 drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
+drawable offline_dialog_background
+drawable offline_dialog_default_icon_42dp
 id accessibility_action_clickable_span
 id accessibility_custom_action_0
 id accessibility_custom_action_1
@@ -196,9 +248,17 @@ id action_divider
 id action_image
 id action_text
 id actions
+id adjust_height
+id adjust_width
 id androidx_compose_ui_view_composition_context
 id async
+id auto
 id blocking
+id browser_actions_header_text
+id browser_actions_menu_item_icon
+id browser_actions_menu_item_text
+id browser_actions_menu_items
+id browser_actions_menu_view
 id checkBox
 id checkBoxIcon
 id checkBoxText
@@ -296,6 +356,7 @@ id childStub9_wrap_wrap
 id chronometer
 id compose_view_saveable_id_tag
 id consume_window_insets_tag
+id dark
 id deletedViewId
 id dialog_button
 id edit_text_id
@@ -308,17 +369,24 @@ id hide_ime_id
 id hide_in_inspector_tag
 id icon
 id icon_group
+id icon_only
 id info
 id inspection_slot_table_set
 id is_pooling_container_tag
 id italic
+id layout
+id light
 id line1
 id line3
+id none
 id normal
 id notification_background
 id notification_main_column
 id notification_main_column_container
 id off
+id offline_dialog_advertiser_name
+id offline_dialog_image
+id offline_dialog_text
 id on
 id pooling_container_listener_holder_tag
 id radioIcon
@@ -331,6 +399,7 @@ id rootStubId
 id rootView
 id sizeView
 id sizeViewStub
+id standard
 id switchText
 id switchThumb
 id switchTrack
@@ -356,7 +425,9 @@ id view_tree_lifecycle_owner
 id view_tree_on_back_pressed_dispatcher_owner
 id view_tree_saved_state_registry_owner
 id view_tree_view_model_store_owner
+id wide
 id wrapped_composition_tag
+integer google_play_services_version
 integer m3c_window_layout_in_display_cutout_mode
 integer status_bar_notification_info_maxnum
 interpolator glance_btn_checkbox_checked_mtrl_animation_interpolator_0
@@ -365,6 +436,7 @@ interpolator glance_btn_checkbox_unchecked_mtrl_animation_interpolator_0
 interpolator glance_btn_checkbox_unchecked_mtrl_animation_interpolator_1
 interpolator glance_btn_radio_to_off_mtrl_animation_interpolator_0
 interpolator glance_btn_radio_to_on_mtrl_animation_interpolator_0
+layout admob_empty_layout
 layout box_center_horizontal_bottom
 layout box_center_horizontal_bottom_0children
 layout box_center_horizontal_bottom_10children
@@ -565,6 +637,8 @@ layout box_start_top_7children
 layout box_start_top_8children
 layout box_start_top_9children
 layout box_wrapwidth_expandheight
+layout browser_actions_context_menu_page
+layout browser_actions_context_menu_row
 layout column_center_horizontal_bottom
 layout column_center_horizontal_center_vertical
 layout column_center_horizontal_null_0children
@@ -965,6 +1039,7 @@ layout notification_template_custom_big
 layout notification_template_icon_group
 layout notification_template_part_chronometer
 layout notification_template_part_time
+layout offline_ads_dialog
 layout radio_column_center_horizontal_bottom
 layout radio_column_center_horizontal_center_vertical
 layout radio_column_center_horizontal_null_0children
@@ -1549,9 +1624,31 @@ string call_notification_ongoing_text
 string call_notification_screening_text
 string close_drawer
 string close_sheet
+string common_google_play_services_enable_button
+string common_google_play_services_enable_text
+string common_google_play_services_enable_title
+string common_google_play_services_install_button
+string common_google_play_services_install_text
+string common_google_play_services_install_title
+string common_google_play_services_notification_channel_name
+string common_google_play_services_notification_ticker
+string common_google_play_services_unknown_issue
+string common_google_play_services_unsupported_text
+string common_google_play_services_update_button
+string common_google_play_services_update_text
+string common_google_play_services_update_title
+string common_google_play_services_updating_text
+string common_google_play_services_wear_update_text
+string common_open_on_phone
+string common_signin_button_text
+string common_signin_button_text_long
+string copy_toast_msg
 string default_error_message
 string default_popup_window_title
 string dropdown_menu
+string fallback_menu_item_copy_link
+string fallback_menu_item_open_in_browser
+string fallback_menu_item_share_link
 string glance_error_layout_text
 string glance_error_layout_text_v2
 string glance_error_layout_title
@@ -1614,10 +1711,31 @@ string m3c_time_picker_period_toggle_description
 string m3c_time_picker_pm
 string m3c_tooltip_long_press_label
 string m3c_tooltip_pane_description
+string native_body
+string native_headline
+string native_media_view
 string navigation_menu
 string not_selected
+string notifications_permission_confirm
+string notifications_permission_decline
+string notifications_permission_title
+string offline_dialog_image_description
+string offline_dialog_text
+string offline_notification_title
+string offline_notification_title_with_advertiser
+string offline_opt_in_confirm
+string offline_opt_in_decline
+string offline_opt_in_message
+string offline_opt_in_title
 string range_end
 string range_start
+string s1
+string s2
+string s3
+string s4
+string s5
+string s6
+string s7
 string selected
 string state_empty
 string state_off
@@ -1628,6 +1746,7 @@ string tab
 string template_percent
 string tooltip_description
 string tooltip_label
+string watermark_label_prefix
 style Base_Glance_AppWidget_Background
 style DialogWindowTheme
 style EdgeToEdgeFloatingDialogTheme
@@ -1670,10 +1789,12 @@ style TextAppearance_Compat_Notification_Info
 style TextAppearance_Compat_Notification_Line2
 style TextAppearance_Compat_Notification_Time
 style TextAppearance_Compat_Notification_Title
+style Theme_IAPTheme
 style Theme_MinimalTasks
 style Widget_Compat_NotificationActionContainer
 style Widget_Compat_NotificationActionText
 style Widget_Glance_AppWidget_CallbackTrampoline
+styleable AdsAttrs adSize adSizes adUnitId
 styleable Capability queryPatterns shortcutMatchRequired
 styleable ColorStateListItem android_color android_alpha android_lStar alpha lStar
 styleable FontFamily fontProviderAuthority fontProviderCerts fontProviderFallbackQuery fontProviderFetchStrategy fontProviderFetchTimeout fontProviderPackage fontProviderQuery fontProviderSystemFontFamily
@@ -1681,4 +1802,8 @@ styleable FontFamilyFont android_font android_fontWeight android_fontStyle andro
 styleable GlanceAppWidget glance_isTopLevelLayout
 styleable GradientColor android_startColor android_endColor android_type android_centerX android_centerY android_gradientRadius android_tileMode android_centerColor android_startX android_startY android_endX android_endY
 styleable GradientColorItem android_color android_offset
+styleable LoadingImageView circleCrop imageAspectRatio imageAspectRatioAdjust
+styleable SignInButton buttonSize colorScheme scopeUris
 xml daily_tick_widget_info
+xml gma_ad_services_config
+xml image_share_filepaths

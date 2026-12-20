@@ -1,13 +1,26 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-36:12
-INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-36:12
-INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-36:12
-INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-36:12
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-43:12
+INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-43:12
+INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-43:12
+INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:2:1-43:12
 MERGED from [androidx.glance:glance:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4b7622ad41cdab3bd46d03afd40a0cd3\transformed\glance-1.1.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.glance:glance-material3:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\6a0e9df30fea03fe62cc9e1da3c2d410\transformed\glance-material3-1.1.0\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:17:1-61:12
+MERGED from [com.google.android.gms:play-services-ads:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\8b0ae002a91b6b7fa291b3932eab03ba\transformed\play-services-ads-23.6.0\AndroidManifest.xml:17:1-25:12
 MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.browser:browser:1.8.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e6aaf02107e519fc240337470b880072\transformed\browser-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.webkit:webkit:1.11.0-alpha02] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b8469eabb70e7a7e15b564d043e96fe2\transformed\webkit-1.11.0-alpha02\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:17:1-112:12
+MERGED from [com.google.android.gms:play-services-ads-base:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bffa2793264bc57ccf8465e21fdd9f67\transformed\play-services-ads-base-23.6.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f0fd0d9edd39a5a3efc31d3dd44448c9\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\5415a6321116d87c843aaaf2354e6037\transformed\play-services-appset-16.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\795972c3db54f822042f9df6efcb8f39\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.android.ump:user-messaging-platform:3.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\fa608ebc3faa2fbc6c42c00cad9e4403\transformed\user-messaging-platform-3.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b05113cd51338cbd49171997e1f0bf9b\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\aa5c74b0ffe02afb1269996739bb0dd7\transformed\material3-release\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.material:material-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\6998eb33fde217f3340500ac59942e9c\transformed\material-release\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material:material-ripple-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\5d5875397fcc5650cfc41142270e0972\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
@@ -29,13 +42,19 @@ MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\xie_x\.gradle\
 MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0a769346f93125a32c8cab4f1ea60cf6\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
 MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\3691ccd266db4f58ad0dd1aebd93551e\transformed\activity-compose-1.9.3\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f5a91c314a42ab3b08830d0910185c2e\transformed\activity-ktx-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\6f6196387e16567870e723cfd9cf4ca6\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\01d79526c52c7ae07dbae1e4e8b8653f\transformed\activity-1.9.3\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.work:work-runtime-ktx:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e1b5da841c4363d11f3152e6fdfabbd5\transformed\work-runtime-ktx-2.7.1\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:17:1-145:12
 MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\8c7b5f853c4fd52bdc793d8dee14a6e8\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\ea2d9b2eeacd0683d64b573e8c4b1b08\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\93c59d55e0270b7b76cad2ed79a12a2a\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\902db4656b03f43eae7ca8381a3d4428\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\29b4732c71e67f54bb05edfe0b3d3bdc\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0961f2951c115d2cd8518d6427505c22\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
 MERGED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\3b3ed8f8795a7518264589320ebf030e\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:17:1-28:12
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1c9409b459e0aa3252982ae846cb8ea\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\79ee713b14e5b9f22df554e6e1239e8e\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\67d9e0d65b185305c2445d2c481a34a2\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
@@ -44,6 +63,7 @@ MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\xie_x\.gradle\
 MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\62cc4c9f41cd93573ea9c5c7a5b7d70b\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\51d02856ad511020f7f7b83666f0bc36\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bd4bb914e9852f59d9b3c9a7cec4721c\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c7c65796c0197b89e8f90f3100c50160\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:2:1-5:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\053c29e413375d9f386b4f89c07de9a9\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\ac12cf73aa435578ef38484d8028942c\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\cf555e086ed67f452abb9688ff0bd934\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
@@ -77,13 +97,47 @@ uses-permission#android.permission.VIBRATE
 ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:4:5-66
 	android:name
 		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:4:22-63
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:5:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:6:5-79
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:6:22-76
 application
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:6:5-34:19
-INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:6:5-34:19
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:8:5-41:19
+INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:8:5-41:19
 MERGED from [androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:22:5-59:19
 MERGED from [androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:22:5-59:19
 MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:23:5-28:19
 MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:23:5-28:19
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:70:5-110:19
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:70:5-110:19
+MERGED from [com.google.android.gms:play-services-ads-base:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bffa2793264bc57ccf8465e21fdd9f67\transformed\play-services-ads-base-23.6.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-base:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bffa2793264bc57ccf8465e21fdd9f67\transformed\play-services-ads-base-23.6.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f0fd0d9edd39a5a3efc31d3dd44448c9\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f0fd0d9edd39a5a3efc31d3dd44448c9\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\5415a6321116d87c843aaaf2354e6037\transformed\play-services-appset-16.0.1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\5415a6321116d87c843aaaf2354e6037\transformed\play-services-appset-16.0.1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\795972c3db54f822042f9df6efcb8f39\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\795972c3db54f822042f9df6efcb8f39\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b05113cd51338cbd49171997e1f0bf9b\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b05113cd51338cbd49171997e1f0bf9b\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
 MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\80123a2520644cc5c7b53c9faeac9b9f\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\80123a2520644cc5c7b53c9faeac9b9f\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0a769346f93125a32c8cab4f1ea60cf6\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
@@ -94,6 +148,8 @@ MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\t
 MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0961f2951c115d2cd8518d6427505c22\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
 MERGED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e748f9a85b9a8ef5a9c79e0ee9bc74ec\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e748f9a85b9a8ef5a9c79e0ee9bc74ec\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
@@ -109,55 +165,61 @@ MERGED from [androidx.room:room-runtime:2.2.5] C:\Users\xie_x\.gradle\caches\9.6
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:11:9-35
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:13:9-35
 	android:label
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:10:9-41
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:12:9-41
 	android:roundIcon
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:9:9-54
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:11:9-54
 	android:icon
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:8:9-43
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:10:9-43
 	android:allowBackup
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:7:9-35
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:9:9-35
 	android:theme
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:12:9-50
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:14:9-50
+meta-data#com.google.android.gms.ads.APPLICATION_ID
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:16:9-18:69
+	android:value
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:18:13-67
+	android:name
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:17:13-69
 activity#com.example.minimaltasks.MainActivity
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:13:9-22:20
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:20:9-29:20
 	android:windowSoftInputMode
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:16:13-55
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:23:13-55
 	android:exported
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:15:13-36
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:22:13-36
 	android:theme
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:17:13-54
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:24:13-54
 	android:name
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:14:13-41
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:21:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:18:13-21:29
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:25:13-28:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:19:17-69
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:26:17-69
 	android:name
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:19:25-66
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:26:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:20:17-77
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:27:17-77
 	android:name
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:20:27-74
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:27:27-74
 receiver#com.example.minimaltasks.widget.DailyTickWidgetReceiver
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:24:9-33:20
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:31:9-40:20
 	android:exported
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:26:13-36
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:33:13-36
 	android:name
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:25:13-59
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:32:13-59
 intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:27:13-29:29
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:34:13-36:29
 action#android.appwidget.action.APPWIDGET_UPDATE
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:28:17-84
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:35:17-84
 	android:name
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:28:25-81
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:35:25-81
 meta-data#android.appwidget.provider
-ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:30:13-32:66
+ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:37:13-39:66
 	android:resource
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:32:17-63
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:39:17-63
 	android:name
-		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:31:17-58
+		ADDED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:38:17-58
 uses-sdk
 INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml
@@ -168,8 +230,34 @@ MERGED from [androidx.glance:glance-material3:1.1.0] C:\Users\xie_x\.gradle\cach
 MERGED from [androidx.glance:glance-material3:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\6a0e9df30fea03fe62cc9e1da3c2d410\transformed\glance-material3-1.1.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\8b0ae002a91b6b7fa291b3932eab03ba\transformed\play-services-ads-23.6.0\AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-ads:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\8b0ae002a91b6b7fa291b3932eab03ba\transformed\play-services-ads-23.6.0\AndroidManifest.xml:21:5-23:52
 MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.browser:browser:1.8.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e6aaf02107e519fc240337470b880072\transformed\browser-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.8.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e6aaf02107e519fc240337470b880072\transformed\browser-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.11.0-alpha02] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b8469eabb70e7a7e15b564d043e96fe2\transformed\webkit-1.11.0-alpha02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.11.0-alpha02] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b8469eabb70e7a7e15b564d043e96fe2\transformed\webkit-1.11.0-alpha02\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bffa2793264bc57ccf8465e21fdd9f67\transformed\play-services-ads-base-23.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bffa2793264bc57ccf8465e21fdd9f67\transformed\play-services-ads-base-23.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f0fd0d9edd39a5a3efc31d3dd44448c9\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f0fd0d9edd39a5a3efc31d3dd44448c9\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\5415a6321116d87c843aaaf2354e6037\transformed\play-services-appset-16.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\5415a6321116d87c843aaaf2354e6037\transformed\play-services-appset-16.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\795972c3db54f822042f9df6efcb8f39\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\795972c3db54f822042f9df6efcb8f39\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:3.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\fa608ebc3faa2fbc6c42c00cad9e4403\transformed\user-messaging-platform-3.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:3.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\fa608ebc3faa2fbc6c42c00cad9e4403\transformed\user-messaging-platform-3.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b05113cd51338cbd49171997e1f0bf9b\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b05113cd51338cbd49171997e1f0bf9b\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
 MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\aa5c74b0ffe02afb1269996739bb0dd7\transformed\material3-release\AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\aa5c74b0ffe02afb1269996739bb0dd7\transformed\material3-release\AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material:material-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\6998eb33fde217f3340500ac59942e9c\transformed\material-release\AndroidManifest.xml:5:5-44
@@ -212,6 +300,8 @@ MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\xie_x\.gradle\ca
 MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\3691ccd266db4f58ad0dd1aebd93551e\transformed\activity-compose-1.9.3\AndroidManifest.xml:5:5-44
 MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f5a91c314a42ab3b08830d0910185c2e\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
 MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f5a91c314a42ab3b08830d0910185c2e\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\6f6196387e16567870e723cfd9cf4ca6\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\6f6196387e16567870e723cfd9cf4ca6\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.activity:activity:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\01d79526c52c7ae07dbae1e4e8b8653f\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
 MERGED from [androidx.activity:activity:1.9.3] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\01d79526c52c7ae07dbae1e4e8b8653f\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
 MERGED from [androidx.work:work-runtime-ktx:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e1b5da841c4363d11f3152e6fdfabbd5\transformed\work-runtime-ktx-2.7.1\AndroidManifest.xml:20:5-22:41
@@ -222,10 +312,20 @@ MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\xie_x\.gradle\caches\9.6
 MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\8c7b5f853c4fd52bdc793d8dee14a6e8\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\ea2d9b2eeacd0683d64b573e8c4b1b08\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
 MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\ea2d9b2eeacd0683d64b573e8c4b1b08\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\93c59d55e0270b7b76cad2ed79a12a2a\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\93c59d55e0270b7b76cad2ed79a12a2a\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\902db4656b03f43eae7ca8381a3d4428\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\902db4656b03f43eae7ca8381a3d4428\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\29b4732c71e67f54bb05edfe0b3d3bdc\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\29b4732c71e67f54bb05edfe0b3d3bdc\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0961f2951c115d2cd8518d6427505c22\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0961f2951c115d2cd8518d6427505c22\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\3b3ed8f8795a7518264589320ebf030e\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\3b3ed8f8795a7518264589320ebf030e\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1c9409b459e0aa3252982ae846cb8ea\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1c9409b459e0aa3252982ae846cb8ea\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\79ee713b14e5b9f22df554e6e1239e8e\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
@@ -242,6 +342,8 @@ MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\Users\xie_x\.gradle\
 MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\51d02856ad511020f7f7b83666f0bc36\transformed\lifecycle-service-2.8.7\AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bd4bb914e9852f59d9b3c9a7cec4721c\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\bd4bb914e9852f59d9b3c9a7cec4721c\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c7c65796c0197b89e8f90f3100c50160\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c7c65796c0197b89e8f90f3100c50160\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\053c29e413375d9f386b4f89c07de9a9\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\053c29e413375d9f386b4f89c07de9a9\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\ac12cf73aa435578ef38484d8028942c\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
@@ -284,6 +386,8 @@ MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\xie_x\.gradle\cache
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\26f24c265878d94a8ef67d16dd96305a\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\7b4ca4373494ce2b473c72ed314dad29\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\7b4ca4373494ce2b473c72ed314dad29\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+	tools:overrideLibrary
+		ADDED from [com.google.android.gms:play-services-ads:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\8b0ae002a91b6b7fa291b3932eab03ba\transformed\play-services-ads-23.6.0\AndroidManifest.xml:23:9-49
 	android:targetSdkVersion
 		INJECTED from C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
@@ -362,6 +466,155 @@ ADDED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\
 		ADDED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:26:13-69
 	android:name
 		ADDED from [androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:25:13-73
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f0fd0d9edd39a5a3efc31d3dd44448c9\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\f0fd0d9edd39a5a3efc31d3dd44448c9\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:26:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:27:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:27:22-79
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:28:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:28:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_TOPICS
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:29:5-83
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:29:22-80
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:30:5-32:31
+REJECTED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
+	tools:node
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:32:9-28
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:31:9-65
+queries
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:35:5-68:15
+intent#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+data:scheme:https
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:38:9-44:18
+action#android.intent.action.VIEW
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:39:13-65
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:39:21-62
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:41:13-74
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:41:23-71
+data
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:43:13-44
+	android:scheme
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:43:19-41
+intent#action:name:android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:47:9-49:18
+action#android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:48:13-90
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:48:21-87
+intent#action:name:android.intent.action.INSERT+data:mimeType:vnd.android.cursor.dir/event
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:52:9-56:18
+action#android.intent.action.INSERT
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:53:13-67
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:53:21-64
+intent#action:name:android.intent.action.VIEW+data:scheme:sms
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:57:9-61:18
+intent#action:name:android.intent.action.DIAL+data:path:tel:
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:62:9-66:18
+action#android.intent.action.DIAL
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:63:13-65
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:63:21-62
+activity#com.google.android.gms.ads.AdActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:73:9-78:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:76:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:78:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:75:13-122
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:77:13-61
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:74:13-65
+provider#com.google.android.gms.ads.MobileAdsInitProvider
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:80:9-85:43
+	android:authorities
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:82:13-73
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:83:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:85:13-40
+	android:initOrder
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:84:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:81:13-76
+service#com.google.android.gms.ads.AdService
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:87:9-91:43
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:89:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:90:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:91:13-40
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:88:13-64
+activity#com.google.android.gms.ads.OutOfContextTestingActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:93:9-97:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:96:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:97:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:95:13-122
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:94:13-82
+activity#com.google.android.gms.ads.NotificationHandlerActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:98:9-105:43
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:100:13-46
+	android:launchMode
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:102:13-44
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:101:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:105:13-40
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:104:13-72
+	android:taskAffinity
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:103:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:99:13-82
+property#android.adservices.AD_SERVICES_CONFIG
+ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:107:9-109:62
+	android:resource
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:109:13-59
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:23.6.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\91256e7ff96d55650b331dc5532890e1\transformed\play-services-ads-lite-23.6.0\AndroidManifest.xml:108:13-65
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\d135277e1b55f6a341d43ceb4acc71ca\transformed\play-services-base-18.0.0\AndroidManifest.xml:20:19-85
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b6263d999ef08eff3b3942e509d5f580\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:25:22-65
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\4a72ec556459bff49af43c01b5655c46\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
 activity#androidx.activity.ComponentActivity
 ADDED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\80123a2520644cc5c7b53c9faeac9b9f\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
 	android:exported
@@ -374,18 +627,6 @@ ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle
 		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0a769346f93125a32c8cab4f1ea60cf6\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
 	android:name
 		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0a769346f93125a32c8cab4f1ea60cf6\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
-uses-permission#android.permission.WAKE_LOCK
-ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
-	android:name
-		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:22-65
-uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
-	android:name
-		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:22-76
-uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
-ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
-	android:name
-		ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:22-78
 uses-permission#android.permission.FOREGROUND_SERVICE
 ADDED from [androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:5-77
 	android:name
@@ -638,6 +879,12 @@ uses-permission#com.example.minimaltasks.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSIO
 ADDED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\11a6e8bc9381d7f9cfbbe247137be7e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
 meta-data#androidx.lifecycle.ProcessLifecycleInitializer
 ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e748f9a85b9a8ef5a9c79e0ee9bc74ec\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
 	android:value

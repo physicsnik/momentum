@@ -1,6 +1,8 @@
 package com.example.minimaltasks.ui
 
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.os.VibrationEffect
 import android.os.Vibrator
 import androidx.compose.animation.animateColorAsState
@@ -497,6 +499,7 @@ private fun TodayContent(
     val finishedToday = general.filter { it.isCompleted && it.completedDate == todayStr }
 
     Column(modifier = modifier.fillMaxSize()) {
+        BannerAdView()
         if (totalCount > 0) {
             val progress = (doneCount.toFloat() / totalCount.toFloat()).coerceIn(0f, 1f)
             LinearProgressIndicator(
@@ -1259,6 +1262,30 @@ private fun SettingsContent(
                     color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.padding(top = 8.dp)
                 )
+            }
+        }
+
+        item { HorizontalDivider(Modifier.padding(vertical = 8.dp)) }
+
+        item {
+            Text("ABOUT & LEGAL", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+        }
+
+        item {
+            val context = LocalContext.current
+            Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                TextButton(onClick = {
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://physicsnik.github.io/momentum/privacy-policy.html"))
+                    context.startActivity(intent)
+                }) {
+                    Text("Privacy Policy")
+                }
+                TextButton(onClick = {
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://physicsnik.github.io/momentum/terms.html"))
+                    context.startActivity(intent)
+                }) {
+                    Text("Terms of Service")
+                }
             }
         }
     }
