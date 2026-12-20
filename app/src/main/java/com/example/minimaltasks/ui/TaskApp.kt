@@ -523,6 +523,8 @@ private fun TodayContent(
             )
         }
 
+        val allDoneToday = totalCount > 0 && doneCount >= totalCount
+
         LazyColumn(
             modifier = Modifier
                 .weight(1f)
@@ -530,6 +532,34 @@ private fun TodayContent(
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
+            if (allDoneToday) {
+                item {
+                    Card(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 4.dp),
+                        colors = CardDefaults.cardColors(
+                            containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.35f)
+                        ),
+                        shape = RoundedCornerShape(12.dp)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(12.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = "All tasks complete · Take a breath 🌿",
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                        }
+                    }
+                }
+            }
+
             if (recurring.isNotEmpty()) {
                 item {
                     SectionHeader("Daily & Recurring")
@@ -614,31 +644,19 @@ private fun TodayContent(
                 }
             }
 
-            val allDoneToday = totalCount > 0 && doneCount >= totalCount
-            if (allDoneToday || (recurring.isEmpty() && general.isEmpty())) {
+            if (recurring.isEmpty() && general.isEmpty() && totalCount == 0) {
                 item {
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(vertical = 64.dp),
+                            .padding(top = 64.dp),
                         contentAlignment = Alignment.Center
                     ) {
-                        Column(
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            Text(
-                                text = if (allDoneToday) "All tasks complete" else "All clear",
-                                style = MaterialTheme.typography.titleMedium,
-                                fontWeight = FontWeight.SemiBold,
-                                color = MaterialTheme.colorScheme.primary
-                            )
-                            Text(
-                                text = if (allDoneToday) "Take a breath · Momentum maintained 🌿" else "Add a task below to start your day.",
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
+                        Text(
+                            "All clear. Add a task below.",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
                     }
                 }
             }
