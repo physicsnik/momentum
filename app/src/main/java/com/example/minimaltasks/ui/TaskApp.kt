@@ -270,40 +270,47 @@ fun TaskApp(repository: TaskRepository) {
     val doneToday = todayRecurring.count { it.isCompleted || it.isSkippedToday } + activeGeneral.count { it.isCompleted }
 
     AppTheme(settings = settings) {
-        Scaffold(
-            snackbarHost = { SnackbarHost(snackbarHostState) },
-            topBar = {
-                TopAppBar(
-                    title = {
-                        Text(
-                            when (currentScreen) {
-                                Screen.TODAY -> "Today"
-                                Screen.ARCHIVE -> "Archive"
-                                Screen.SETTINGS -> "Settings"
-                            },
-                            fontWeight = FontWeight.SemiBold
-                        )
-                    },
-                    navigationIcon = {
-                        if (currentScreen != Screen.TODAY) {
-                            IconButton(onClick = { currentScreen = Screen.TODAY }) {
-                                Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back")
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .statusBarsPadding()
+        ) {
+            BannerAdView()
+            Scaffold(
+                modifier = Modifier.weight(1f),
+                snackbarHost = { SnackbarHost(snackbarHostState) },
+                topBar = {
+                    TopAppBar(
+                        title = {
+                            Text(
+                                when (currentScreen) {
+                                    Screen.TODAY -> "Today"
+                                    Screen.ARCHIVE -> "Archive"
+                                    Screen.SETTINGS -> "Settings"
+                                },
+                                fontWeight = FontWeight.SemiBold
+                            )
+                        },
+                        navigationIcon = {
+                            if (currentScreen != Screen.TODAY) {
+                                IconButton(onClick = { currentScreen = Screen.TODAY }) {
+                                    Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back")
+                                }
+                            }
+                        },
+                        actions = {
+                            if (currentScreen == Screen.TODAY) {
+                                IconButton(onClick = { currentScreen = Screen.ARCHIVE }) {
+                                    Icon(Icons.Rounded.Inventory2, contentDescription = "Archive")
+                                }
+                                IconButton(onClick = { currentScreen = Screen.SETTINGS }) {
+                                    Icon(Icons.Rounded.Settings, contentDescription = "Settings")
+                                }
                             }
                         }
-                    },
-                    actions = {
-                        if (currentScreen == Screen.TODAY) {
-                            IconButton(onClick = { currentScreen = Screen.ARCHIVE }) {
-                                Icon(Icons.Rounded.Inventory2, contentDescription = "Archive")
-                            }
-                            IconButton(onClick = { currentScreen = Screen.SETTINGS }) {
-                                Icon(Icons.Rounded.Settings, contentDescription = "Settings")
-                            }
-                        }
-                    }
-                )
-            }
-        ) { innerPadding ->
+                    )
+                }
+            ) { innerPadding ->
             when (currentScreen) {
                 Screen.TODAY -> TodayContent(
                     modifier = Modifier.padding(innerPadding),
@@ -399,6 +406,7 @@ fun TaskApp(repository: TaskRepository) {
                 )
             }
         }
+      }
     }
 }
 
@@ -499,7 +507,6 @@ private fun TodayContent(
     val finishedToday = general.filter { it.isCompleted && it.completedDate == todayStr }
 
     Column(modifier = modifier.fillMaxSize()) {
-        BannerAdView()
         if (totalCount > 0) {
             val progress = (doneCount.toFloat() / totalCount.toFloat()).coerceIn(0f, 1f)
             LinearProgressIndicator(
@@ -607,19 +614,31 @@ private fun TodayContent(
                 }
             }
 
-            if (recurring.isEmpty() && general.isEmpty()) {
+            val allDoneToday = totalCount > 0 && doneCount >= totalCount
+            if (allDoneToday || (recurring.isEmpty() && general.isEmpty())) {
                 item {
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(top = 64.dp),
+                            .padding(vertical = 64.dp),
                         contentAlignment = Alignment.Center
                     ) {
-                        Text(
-                            "All clear. Add a task below.",
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
+                        Column(
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Text(
+                                text = if (allDoneToday) "All tasks complete" else "All clear",
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.SemiBold,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                            Text(
+                                text = if (allDoneToday) "Take a breath · Momentum maintained 🌿" else "Add a task below to start your day.",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
                     }
                 }
             }
