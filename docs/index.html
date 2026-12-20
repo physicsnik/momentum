@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momentum — Minimalist Task & Habit Tracker</title>
+    <style>
+        :root {
+            --bg: #0F172A;
+            --surface: #1E293B;
+            --primary: #6366F1;
+            --text: #F8FAFC;
+            --text-secondary: #94A3B8;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #38BDF8, #6366F1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        p {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.2s;
+            display: inline-block;
+        }
+        .btn:hover {
+            opacity: 0.9;
+        }
+        .features {
+            margin-top: 3rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            text-align: left;
+        }
+        .feature-card {
+            background-color: var(--surface);
+            padding: 1.25rem;
+            border-radius: 12px;
+        }
+        .feature-card h3 {
+            margin-top: 0;
+            color: var(--text);
+            font-size: 1.1rem;
+        }
+        .feature-card p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+        footer {
+            margin-top: 4rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #38BDF8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Momentum</h1>
+        <p>A lightning-fast, zero-bloat task and habit tracker built with Jetpack Compose & Material 3. Designed around minimalism, speed, and satisfying haptic feedback.</p>
+        <a href="https://github.com/physicsnik/momentum" class="btn">View on GitHub</a>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>⚡ Quick Add</h3>
+                <p>Natural language date parsing. Type "Buy milk tomorrow" and you're done.</p>
+            </div>
+            <div class="feature-card">
+                <h3>✨ Tactile Feedback</h3>
+                <p>Satisfying haptic vibrations and smooth swipe gestures.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔥 Habit Streaks</h3>
+                <p>7-day consistency dots and streak counters to keep you motivated.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🖤 OLED True Black</h3>
+                <p>Custom theme modes and clean accent color presets.</p>
+            </div>
+        </div>
+
+        <footer>
+            Contact: <a href="mailto:physicsnik@gmail.com">physicsnik@gmail.com</a>
+        </footer>
+    </div>
+</body>
+</html>
