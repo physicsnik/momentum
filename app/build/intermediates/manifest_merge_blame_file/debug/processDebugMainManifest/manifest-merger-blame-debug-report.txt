@@ -1,0 +1,449 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.minimaltasks"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.VIBRATE" />
+11-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:4:5-66
+11-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:4:22-63
+12    <uses-permission android:name="android.permission.WAKE_LOCK" />
+12-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
+12-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:22-65
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
+13-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:22-76
+14    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+14-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
+14-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:22-78
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:5-77
+15-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:22-74
+16
+17    <permission
+17-->[androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.minimaltasks.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.minimaltasks.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:6:5-34:19
+24        android:allowBackup="true"
+24-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:7:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.15.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0fef61502be56538db535a46bace14f2\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@mipmap/ic_launcher"
+28-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:8:9-43
+29        android:label="@string/app_name"
+29-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:10:9-41
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:9:9-54
+31        android:supportsRtl="true"
+31-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:11:9-35
+32        android:theme="@style/Theme.MinimalTasks" >
+32-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:12:9-50
+33        <activity
+33-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:13:9-22:20
+34            android:name="com.example.minimaltasks.MainActivity"
+34-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:14:13-41
+35            android:exported="true"
+35-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:15:13-36
+36            android:theme="@style/Theme.MinimalTasks"
+36-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:17:13-54
+37            android:windowSoftInputMode="adjustResize" >
+37-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:16:13-55
+38            <intent-filter>
+38-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:18:13-21:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:19:17-69
+39-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:19:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:20:17-77
+41-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:20:27-74
+42            </intent-filter>
+43        </activity>
+44
+45        <receiver
+45-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:24:9-33:20
+46            android:name="com.example.minimaltasks.widget.DailyTickWidgetReceiver"
+46-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:25:13-59
+47            android:exported="true" >
+47-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:26:13-36
+48            <intent-filter>
+48-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:27:13-29:29
+49                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+49-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:28:17-84
+49-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:28:25-81
+50            </intent-filter>
+51
+52            <meta-data
+52-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:30:13-32:66
+53                android:name="android.appwidget.provider"
+53-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:31:17-58
+54                android:resource="@xml/daily_tick_widget_info" />
+54-->C:\Users\xie_x\switchdrive\Institution\Android\DailyTick\app\src\main\AndroidManifest.xml:32:17-63
+55        </receiver>
+56
+57        <activity
+57-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:23:9-28:62
+58            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+58-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:24:13-85
+59            android:enabled="true"
+59-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:25:13-35
+60            android:excludeFromRecents="true"
+60-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:26:13-46
+61            android:exported="false"
+61-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:27:13-37
+62            android:theme="@android:style/Theme.NoDisplay" />
+62-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:28:13-59
+63        <activity
+63-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:29:9-36:81
+64            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+64-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:30:13-94
+65            android:enabled="true"
+65-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:31:13-35
+66            android:exported="false"
+66-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:32:13-37
+67            android:launchMode="singleInstance"
+67-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:33:13-48
+68            android:noHistory="true"
+68-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:34:13-37
+69            android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+69-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:35:13-91
+70            android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline" />
+70-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:36:13-78
+71
+72        <receiver
+72-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:38:9-41:40
+73            android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+73-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:39:13-92
+74            android:enabled="true"
+74-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:40:13-35
+75            android:exported="false" />
+75-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:41:13-37
+76        <receiver
+76-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:42:9-45:40
+77            android:name="androidx.glance.appwidget.UnmanagedSessionReceiver"
+77-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:43:13-78
+78            android:enabled="true"
+78-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:44:13-35
+79            android:exported="false" />
+79-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:45:13-37
+80        <receiver
+80-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:46:9-53:20
+81            android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+81-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:47:13-79
+82            android:enabled="true"
+82-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:48:13-35
+83            android:exported="false" >
+83-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:49:13-37
+84            <intent-filter>
+84-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:50:13-52:29
+85                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+85-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:51:17-84
+85-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:51:25-81
+86            </intent-filter>
+87        </receiver>
+88
+89        <service
+89-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:55:9-58:72
+90            android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+90-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:56:13-78
+91            android:exported="true"
+91-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:57:13-36
+92            android:permission="android.permission.BIND_REMOTEVIEWS" />
+92-->[androidx.glance:glance-appwidget:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\a1e6e2258bb103649b69c5b2947ea32f\transformed\glance-appwidget-1.1.0\AndroidManifest.xml:58:13-69
+93        <service
+93-->[androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:24:9-27:63
+94            android:name="androidx.core.widget.RemoteViewsCompatService"
+94-->[androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:25:13-73
+95            android:permission="android.permission.BIND_REMOTEVIEWS" />
+95-->[androidx.core:core-remoteviews:1.1.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\1e431c671c1e06ec4d4199c7c32fd4e2\transformed\core-remoteviews-1.1.0\AndroidManifest.xml:26:13-69
+96
+97        <activity
+97-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\80123a2520644cc5c7b53c9faeac9b9f\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
+98            android:name="androidx.activity.ComponentActivity"
+98-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\80123a2520644cc5c7b53c9faeac9b9f\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:24:13-63
+99            android:exported="true" />
+99-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\80123a2520644cc5c7b53c9faeac9b9f\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:25:13-36
+100        <activity
+100-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0a769346f93125a32c8cab4f1ea60cf6\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+101            android:name="androidx.compose.ui.tooling.PreviewActivity"
+101-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0a769346f93125a32c8cab4f1ea60cf6\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+102            android:exported="true" />
+102-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0a769346f93125a32c8cab4f1ea60cf6\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+103
+104        <provider
+104-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:31:9-39:20
+105            android:name="androidx.startup.InitializationProvider"
+105-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:32:13-67
+106            android:authorities="com.example.minimaltasks.androidx-startup"
+106-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:33:13-68
+107            android:exported="false" >
+107-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:34:13-37
+108            <meta-data
+108-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:36:13-38:52
+109                android:name="androidx.work.WorkManagerInitializer"
+109-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:37:17-68
+110                android:value="androidx.startup" />
+110-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:38:17-49
+111            <meta-data
+111-->[androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0961f2951c115d2cd8518d6427505c22\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+112                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+112-->[androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0961f2951c115d2cd8518d6427505c22\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+113                android:value="androidx.startup" />
+113-->[androidx.emoji2:emoji2:1.3.0] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\0961f2951c115d2cd8518d6427505c22\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+114            <meta-data
+114-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e748f9a85b9a8ef5a9c79e0ee9bc74ec\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+115                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+115-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e748f9a85b9a8ef5a9c79e0ee9bc74ec\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+116                android:value="androidx.startup" />
+116-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\e748f9a85b9a8ef5a9c79e0ee9bc74ec\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+117            <meta-data
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+118                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+119                android:value="androidx.startup" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+120        </provider>
+121
+122        <service
+122-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:41:9-46:35
+123            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+123-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:42:13-88
+124            android:directBootAware="false"
+124-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:43:13-44
+125            android:enabled="@bool/enable_system_alarm_service_default"
+125-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:44:13-72
+126            android:exported="false" />
+126-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:45:13-37
+127        <service
+127-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:47:9-53:35
+128            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+128-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:48:13-84
+129            android:directBootAware="false"
+129-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:49:13-44
+130            android:enabled="@bool/enable_system_job_service_default"
+130-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:50:13-70
+131            android:exported="true"
+131-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:51:13-36
+132            android:permission="android.permission.BIND_JOB_SERVICE" />
+132-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:52:13-69
+133        <service
+133-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:54:9-59:35
+134            android:name="androidx.work.impl.foreground.SystemForegroundService"
+134-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:55:13-81
+135            android:directBootAware="false"
+135-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:56:13-44
+136            android:enabled="@bool/enable_system_foreground_service_default"
+136-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:57:13-77
+137            android:exported="false" />
+137-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:58:13-37
+138
+139        <receiver
+139-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:61:9-66:35
+140            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+140-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:62:13-88
+141            android:directBootAware="false"
+141-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:63:13-44
+142            android:enabled="true"
+142-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:64:13-35
+143            android:exported="false" />
+143-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:65:13-37
+144        <receiver
+144-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:67:9-77:20
+145            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+145-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:68:13-106
+146            android:directBootAware="false"
+146-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:69:13-44
+147            android:enabled="false"
+147-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:70:13-36
+148            android:exported="false" >
+148-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:71:13-37
+149            <intent-filter>
+149-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:73:13-76:29
+150                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+150-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:17-87
+150-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:25-84
+151                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+151-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:17-90
+151-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:25-87
+152            </intent-filter>
+153        </receiver>
+154        <receiver
+154-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:78:9-88:20
+155            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+155-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:79:13-104
+156            android:directBootAware="false"
+156-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:80:13-44
+157            android:enabled="false"
+157-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:81:13-36
+158            android:exported="false" >
+158-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:82:13-37
+159            <intent-filter>
+159-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:84:13-87:29
+160                <action android:name="android.intent.action.BATTERY_OKAY" />
+160-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:17-77
+160-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:25-74
+161                <action android:name="android.intent.action.BATTERY_LOW" />
+161-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:17-76
+161-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:25-73
+162            </intent-filter>
+163        </receiver>
+164        <receiver
+164-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:89:9-99:20
+165            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+165-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:90:13-104
+166            android:directBootAware="false"
+166-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:91:13-44
+167            android:enabled="false"
+167-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:92:13-36
+168            android:exported="false" >
+168-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:93:13-37
+169            <intent-filter>
+169-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:95:13-98:29
+170                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+170-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:17-83
+170-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:25-80
+171                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+171-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:17-82
+171-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:25-79
+172            </intent-filter>
+173        </receiver>
+174        <receiver
+174-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:100:9-109:20
+175            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+175-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:101:13-103
+176            android:directBootAware="false"
+176-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:102:13-44
+177            android:enabled="false"
+177-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:103:13-36
+178            android:exported="false" >
+178-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:104:13-37
+179            <intent-filter>
+179-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:106:13-108:29
+180                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+180-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:17-79
+180-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:25-76
+181            </intent-filter>
+182        </receiver>
+183        <receiver
+183-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:110:9-121:20
+184            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+184-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:111:13-88
+185            android:directBootAware="false"
+185-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:112:13-44
+186            android:enabled="false"
+186-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:113:13-36
+187            android:exported="false" >
+187-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:114:13-37
+188            <intent-filter>
+188-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:116:13-120:29
+189                <action android:name="android.intent.action.BOOT_COMPLETED" />
+189-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:117:17-79
+189-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:117:25-76
+190                <action android:name="android.intent.action.TIME_SET" />
+190-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:17-73
+190-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:25-70
+191                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+191-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:17-81
+191-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:25-78
+192            </intent-filter>
+193        </receiver>
+194        <receiver
+194-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:122:9-131:20
+195            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+195-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:123:13-99
+196            android:directBootAware="false"
+196-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:124:13-44
+197            android:enabled="@bool/enable_system_alarm_service_default"
+197-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:125:13-72
+198            android:exported="false" >
+198-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:126:13-37
+199            <intent-filter>
+199-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:128:13-130:29
+200                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+200-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:17-98
+200-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:25-95
+201            </intent-filter>
+202        </receiver>
+203        <receiver
+203-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:132:9-142:20
+204            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+204-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:133:13-78
+205            android:directBootAware="false"
+205-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:134:13-44
+206            android:enabled="true"
+206-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:135:13-35
+207            android:exported="true"
+207-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:136:13-36
+208            android:permission="android.permission.DUMP" >
+208-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:137:13-57
+209            <intent-filter>
+209-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:139:13-141:29
+210                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+210-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:17-88
+210-->[androidx.work:work-runtime:2.7.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\56cb4e7f2292b35b625cbcfd9c86131d\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:25-85
+211            </intent-filter>
+212        </receiver>
+213        <receiver
+213-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+214            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+214-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+215            android:directBootAware="false"
+215-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+216            android:enabled="true"
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+217            android:exported="true"
+217-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+218            android:permission="android.permission.DUMP" >
+218-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+219            <intent-filter>
+219-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+220                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+220-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+220-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+221            </intent-filter>
+222            <intent-filter>
+222-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+223                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+223-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+223-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+224            </intent-filter>
+225            <intent-filter>
+225-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+226                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+226-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+226-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+227            </intent-filter>
+228            <intent-filter>
+228-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+229                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+229-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+229-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\c78d91ef24ebc8d1181608f0cf01e439\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+230            </intent-filter>
+231        </receiver>
+232
+233        <service
+233-->[androidx.room:room-runtime:2.2.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b39fea98f9a82db1fcd50559517952f4\transformed\room-runtime-2.2.5\AndroidManifest.xml:25:9-28:40
+234            android:name="androidx.room.MultiInstanceInvalidationService"
+234-->[androidx.room:room-runtime:2.2.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b39fea98f9a82db1fcd50559517952f4\transformed\room-runtime-2.2.5\AndroidManifest.xml:26:13-74
+235            android:directBootAware="true"
+235-->[androidx.room:room-runtime:2.2.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b39fea98f9a82db1fcd50559517952f4\transformed\room-runtime-2.2.5\AndroidManifest.xml:27:13-43
+236            android:exported="false" />
+236-->[androidx.room:room-runtime:2.2.5] C:\Users\xie_x\.gradle\caches\9.6.0\transforms\b39fea98f9a82db1fcd50559517952f4\transformed\room-runtime-2.2.5\AndroidManifest.xml:28:13-37
+237    </application>
+238
+239</manifest>
