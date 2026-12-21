@@ -266,8 +266,12 @@ fun TaskApp(repository: TaskRepository) {
     val archivedGeneral = tasks.filter { !it.isRecurring && it.isCompleted && it.completedDate != todayStr }
         .sortedByDescending { it.completedAtMillis ?: 0L }
 
-    val totalToday = todayRecurring.size + activeGeneral.count { !it.isCompleted }
-    val doneToday = todayRecurring.count { it.isCompleted || it.isSkippedToday } + activeGeneral.count { it.isCompleted }
+    val generalForToday = activeGeneral.filter { task ->
+        task.isCompleted || task.dueDate == null || task.dueDate <= todayStr
+    }
+
+    val totalToday = todayRecurring.size + generalForToday.size
+    val doneToday = todayRecurring.count { it.isCompleted || it.isSkippedToday } + generalForToday.count { it.isCompleted }
 
     AppTheme(settings = settings) {
         Column(
