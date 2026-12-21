@@ -1,4 +1,4 @@
-package com.example.minimaltasks.ui
+package com.xx.minitasks.ui
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -6,8 +6,8 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
-import com.example.minimaltasks.model.AppSettings
-import com.example.minimaltasks.model.ThemeMode
+import com.xx.minitasks.model.AppSettings
+import com.xx.minitasks.model.ThemeMode
 
 @Composable
 fun AppTheme(

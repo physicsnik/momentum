@@ -1,4 +1,4 @@
-package com.example.minimaltasks.model
+package com.xx.minitasks.model
 
 import java.util.UUID
 

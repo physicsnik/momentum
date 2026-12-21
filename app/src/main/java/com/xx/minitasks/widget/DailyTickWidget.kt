@@ -1,4 +1,4 @@
-package com.example.minimaltasks.widget
+package com.xx.minitasks.widget
 
 import android.content.Context
 import androidx.compose.runtime.Composable
@@ -23,7 +23,9 @@ import androidx.glance.layout.padding
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
-import com.example.minimaltasks.data.TaskRepository
+import com.xx.minitasks.data.TaskRepository
+import com.xx.minitasks.model.Task
+import com.xx.minitasks.model.TaskType
 import java.time.DayOfWeek
 
 class DailyTickWidget : GlanceAppWidget() {
@@ -44,11 +46,11 @@ class DailyTickWidget : GlanceAppWidget() {
                 } catch (_: Exception) {}
             }
             when (task.type) {
-                com.example.minimaltasks.model.TaskType.DAILY -> true
-                com.example.minimaltasks.model.TaskType.WEEKDAYS -> isWeekday
-                com.example.minimaltasks.model.TaskType.WEEKENDS -> isWeekend
-                com.example.minimaltasks.model.TaskType.WEEKLY -> true
-                com.example.minimaltasks.model.TaskType.GENERAL -> false
+                TaskType.DAILY -> true
+                TaskType.WEEKDAYS -> isWeekday
+                TaskType.WEEKENDS -> isWeekend
+                TaskType.WEEKLY -> true
+                TaskType.GENERAL -> false
             }
         }
         val activeGeneral = tasks.filter { !it.isRecurring && !it.isCompleted }
@@ -61,7 +63,7 @@ class DailyTickWidget : GlanceAppWidget() {
     }
 
     @Composable
-    private fun WidgetContent(doneToday: Int, totalToday: Int, tasks: List<com.example.minimaltasks.model.Task>) {
+    private fun WidgetContent(doneToday: Int, totalToday: Int, tasks: List<Task>) {
         Column(
             modifier = GlanceModifier
                 .fillMaxSize()
@@ -73,7 +75,7 @@ class DailyTickWidget : GlanceAppWidget() {
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "DailyTick",
+                    text = "Momentum",
                     style = TextStyle(
                         color = ColorProvider(day = Color(0xFF38BDF8), night = Color(0xFF38BDF8)),
                         fontSize = 16.sp,
@@ -82,7 +84,7 @@ class DailyTickWidget : GlanceAppWidget() {
                 )
                 Spacer(GlanceModifier.defaultWeight())
                 Text(
-                    text = "$doneToday / $totalToday done",
+                    text = "$doneToday/$totalToday",
                     style = TextStyle(
                         color = ColorProvider(day = Color(0xFF94A3B8), night = Color(0xFF94A3B8)),
                         fontSize = 12.sp
@@ -92,35 +94,27 @@ class DailyTickWidget : GlanceAppWidget() {
 
             Spacer(GlanceModifier.height(8.dp))
 
-            val uncompleted = tasks.filter { !it.isCompleted && !it.isSkippedToday }.take(4)
-            if (uncompleted.isEmpty()) {
+            if (tasks.isEmpty()) {
                 Text(
-                    text = "All tasks completed! 🎉",
+                    text = "No tasks for today ✨",
                     style = TextStyle(
-                        color = ColorProvider(day = Color(0xFFCBD5E1), night = Color(0xFFCBD5E1)),
-                        fontSize = 13.sp
+                        color = ColorProvider(day = Color(0xFF94A3B8), night = Color(0xFF94A3B8)),
+                        fontSize = 12.sp
                     )
                 )
             } else {
-                uncompleted.forEach { task ->
-                    Row(
-                        modifier = GlanceModifier.padding(vertical = 3.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
+                Column {
+                    tasks.take(4).forEach { task ->
                         Text(
-                            text = "○ ",
+                            text = if (task.isCompleted) "✓ ${task.title}" else "• ${task.title}",
                             style = TextStyle(
-                                color = ColorProvider(day = Color(0xFF6366F1), night = Color(0xFF6366F1)),
-                                fontSize = 14.sp
-                            )
-                        )
-                        Text(
-                            text = task.title,
-                            style = TextStyle(
-                                color = ColorProvider(day = Color(0xFFF8FAFC), night = Color(0xFFF8FAFC)),
+                                color = ColorProvider(
+                                    day = if (task.isCompleted) Color(0xFF64748B) else Color(0xFFF8FAFC),
+                                    night = if (task.isCompleted) Color(0xFF64748B) else Color(0xFFF8FAFC)
+                                ),
                                 fontSize = 13.sp
                             ),
-                            maxLines = 1
+                            modifier = GlanceModifier.padding(vertical = 2.dp)
                         )
                     }
                 }

@@ -1,12 +1,12 @@
-package com.example.minimaltasks.data
+package com.xx.minitasks.data
 
 import android.content.Context
-import com.example.minimaltasks.model.AccentColor
-import com.example.minimaltasks.model.AppSettings
-import com.example.minimaltasks.model.HapticIntensity
-import com.example.minimaltasks.model.Task
-import com.example.minimaltasks.model.TaskType
-import com.example.minimaltasks.model.ThemeMode
+import com.xx.minitasks.model.AccentColor
+import com.xx.minitasks.model.AppSettings
+import com.xx.minitasks.model.HapticIntensity
+import com.xx.minitasks.model.Task
+import com.xx.minitasks.model.TaskType
+import com.xx.minitasks.model.ThemeMode
 import org.json.JSONArray
 import org.json.JSONObject
 import java.time.DayOfWeek

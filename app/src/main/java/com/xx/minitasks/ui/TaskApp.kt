@@ -1,4 +1,4 @@
-package com.example.minimaltasks.ui
+package com.xx.minitasks.ui
 
 import android.content.Context
 import android.content.Intent
@@ -38,13 +38,13 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.isSpecified
-import com.example.minimaltasks.data.TaskRepository
-import com.example.minimaltasks.model.AccentColor
-import com.example.minimaltasks.model.AppSettings
-import com.example.minimaltasks.model.HapticIntensity
-import com.example.minimaltasks.model.Task
-import com.example.minimaltasks.model.TaskType
-import com.example.minimaltasks.model.ThemeMode
+import com.xx.minitasks.data.TaskRepository
+import com.xx.minitasks.model.AccentColor
+import com.xx.minitasks.model.AppSettings
+import com.xx.minitasks.model.HapticIntensity
+import com.xx.minitasks.model.Task
+import com.xx.minitasks.model.TaskType
+import com.xx.minitasks.model.ThemeMode
 import kotlinx.coroutines.launch
 import java.time.DayOfWeek
 import java.time.Instant
