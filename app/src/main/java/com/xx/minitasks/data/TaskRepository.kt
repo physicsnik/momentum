@@ -25,6 +25,7 @@ class TaskRepository(context: Context) {
         private const val KEY_THEME_MODE = "theme_mode"
         private const val KEY_ACCENT_COLOR = "accent_color"
         private const val KEY_HAPTIC_INTENSITY = "haptic_intensity"
+        private const val KEY_SHOW_ADS = "show_ads"
         private const val KEY_LAST_ACTIVE_DATE = "last_active_date"
     }
 
@@ -38,7 +39,8 @@ class TaskRepository(context: Context) {
             autoArchive = prefs.getBoolean(KEY_AUTO_ARCHIVE, false),
             themeMode = try { ThemeMode.valueOf(themeStr) } catch (_: Exception) { ThemeMode.SYSTEM },
             accentColor = try { AccentColor.valueOf(accentStr) } catch (_: Exception) { AccentColor.INDIGO },
-            hapticIntensity = try { HapticIntensity.valueOf(hapticStr) } catch (_: Exception) { HapticIntensity.MEDIUM }
+            hapticIntensity = try { HapticIntensity.valueOf(hapticStr) } catch (_: Exception) { HapticIntensity.MEDIUM },
+            showAds = prefs.getBoolean(KEY_SHOW_ADS, false)
         )
     }
 
@@ -50,6 +52,7 @@ class TaskRepository(context: Context) {
             .putString(KEY_THEME_MODE, settings.themeMode.name)
             .putString(KEY_ACCENT_COLOR, settings.accentColor.name)
             .putString(KEY_HAPTIC_INTENSITY, settings.hapticIntensity.name)
+            .putBoolean(KEY_SHOW_ADS, settings.showAds)
             .apply()
     }
 

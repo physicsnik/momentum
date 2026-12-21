@@ -58,5 +58,6 @@ data class AppSettings(
     val autoArchive: Boolean = false,
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val accentColor: AccentColor = AccentColor.INDIGO,
-    val hapticIntensity: HapticIntensity = HapticIntensity.MEDIUM
+    val hapticIntensity: HapticIntensity = HapticIntensity.MEDIUM,
+    val showAds: Boolean = true
 )

@@ -279,7 +279,9 @@ fun TaskApp(repository: TaskRepository) {
                 .fillMaxSize()
                 .statusBarsPadding()
         ) {
-            BannerAdView()
+            if (settings.showAds) {
+                BannerAdView()
+            }
             Scaffold(
                 modifier = Modifier.weight(1f),
                 snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -1256,6 +1258,26 @@ private fun SettingsContent(
                 Switch(
                     checked = settings.autoArchive,
                     onCheckedChange = { onUpdate(settings.copy(autoArchive = it)) }
+                )
+            }
+        }
+
+        item {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text("Show banner ads", style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        "Display top banner ads (disabled for ad-free experience)",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+                Switch(
+                    checked = settings.showAds,
+                    onCheckedChange = { onUpdate(settings.copy(showAds = it)) }
                 )
             }
         }
