@@ -3,6 +3,7 @@ package com.xx.minitasks.data
 import android.content.Context
 import com.xx.minitasks.model.AccentColor
 import com.xx.minitasks.model.AppSettings
+import com.xx.minitasks.model.EndConditionType
 import com.xx.minitasks.model.HapticIntensity
 import com.xx.minitasks.model.Task
 import com.xx.minitasks.model.TaskType
@@ -26,6 +27,7 @@ class TaskRepository(context: Context) {
         private const val KEY_ACCENT_COLOR = "accent_color"
         private const val KEY_HAPTIC_INTENSITY = "haptic_intensity"
         private const val KEY_SHOW_ADS = "show_ads"
+        private const val KEY_FIRST_RUN = "is_first_run"
         private const val KEY_LAST_ACTIVE_DATE = "last_active_date"
     }
 
@@ -40,7 +42,8 @@ class TaskRepository(context: Context) {
             themeMode = try { ThemeMode.valueOf(themeStr) } catch (_: Exception) { ThemeMode.SYSTEM },
             accentColor = try { AccentColor.valueOf(accentStr) } catch (_: Exception) { AccentColor.INDIGO },
             hapticIntensity = try { HapticIntensity.valueOf(hapticStr) } catch (_: Exception) { HapticIntensity.MEDIUM },
-            showAds = prefs.getBoolean(KEY_SHOW_ADS, false)
+            showAds = prefs.getBoolean(KEY_SHOW_ADS, true),
+            isFirstRun = prefs.getBoolean(KEY_FIRST_RUN, true)
         )
     }
 
@@ -53,6 +56,7 @@ class TaskRepository(context: Context) {
             .putString(KEY_ACCENT_COLOR, settings.accentColor.name)
             .putString(KEY_HAPTIC_INTENSITY, settings.hapticIntensity.name)
             .putBoolean(KEY_SHOW_ADS, settings.showAds)
+            .putBoolean(KEY_FIRST_RUN, settings.isFirstRun)
             .apply()
     }
 
@@ -72,7 +76,16 @@ class TaskRepository(context: Context) {
     }
 
     fun loadTasks(): List<Task> {
-        val raw = prefs.getString(KEY_TASKS, null) ?: return emptyList()
+        val raw = prefs.getString(KEY_TASKS, null)
+        if (raw == null) {
+            val todayStr = LocalDate.now().toString()
+            val initial = listOf(
+                Task(title = "Welcome to DailyTick! Swipe right to complete 🌿", type = TaskType.GENERAL, dueDate = todayStr),
+                Task(title = "Daily Habit: Try natural input 'Gym tomorrow'", type = TaskType.DAILY, startDate = todayStr, interval = 1)
+            )
+            saveTasks(initial)
+            return initial
+        }
         val array = JSONArray(raw)
         return buildList {
             for (i in 0 until array.length()) {
@@ -102,7 +115,10 @@ class TaskRepository(context: Context) {
                         startDate = obj.optString("startDate", "").ifEmpty { null },
                         interval = obj.optInt("interval", 1),
                         history = historyList,
-                        completedDate = obj.optString("completedDate", "").ifEmpty { null }
+                        completedDate = obj.optString("completedDate", "").ifEmpty { null },
+                        endType = try { EndConditionType.valueOf(obj.optString("endType", EndConditionType.NEVER.name)) } catch (_: Exception) { EndConditionType.NEVER },
+                        endDate = obj.optString("endDate", "").ifEmpty { null },
+                        endAfterCount = if (obj.has("endAfterCount") && obj.getInt("endAfterCount") > 0) obj.getInt("endAfterCount") else null
                     )
                 )
             }
@@ -129,6 +145,9 @@ class TaskRepository(context: Context) {
                 task.history.forEach { historyArray.put(it) }
                 put("history", historyArray)
                 if (task.completedDate != null) put("completedDate", task.completedDate)
+                put("endType", task.endType.name)
+                if (task.endDate != null) put("endDate", task.endDate)
+                if (task.endAfterCount != null) put("endAfterCount", task.endAfterCount)
             }
             array.put(obj)
         }

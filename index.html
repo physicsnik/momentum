@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Momentum — Minimalist Task & Habit Tracker</title>
+    <title>DailyTick v1.4 — Minimalist & Neural Task & Habit Tracker</title>
     <style>
         :root {
             --bg: #0F172A;
             --surface: #1E293B;
             --primary: #6366F1;
+            --primary-accent: #14B8A6;
             --text: #F8FAFC;
             --text-secondary: #94A3B8;
         }
@@ -26,55 +27,87 @@
             text-align: center;
         }
         .container {
-            max-width: 600px;
-            padding: 2rem;
+            max-width: 680px;
+            padding: 2.5rem 1.5rem;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.2);
+            color: #818CF8;
+            padding: 0.35rem 0.85rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(99, 102, 241, 0.4);
         }
         h1 {
-            font-size: 3rem;
-            margin-bottom: 0.5rem;
-            background: linear-gradient(135deg, #38BDF8, #6366F1);
+            font-size: 3.2rem;
+            margin-top: 0;
+            margin-bottom: 0.75rem;
+            background: linear-gradient(135deg, #38BDF8, #6366F1, #14B8A6);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+            letter-spacing: -0.02em;
         }
-        p {
+        p.subtitle {
             color: var(--text-secondary);
             font-size: 1.2rem;
             line-height: 1.6;
             margin-bottom: 2rem;
         }
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
         .btn {
             background-color: var(--primary);
             color: white;
-            padding: 0.75rem 1.5rem;
+            padding: 0.8rem 1.75rem;
             border-radius: 9999px;
             text-decoration: none;
             font-weight: 600;
-            transition: opacity 0.2s;
+            transition: transform 0.2s, opacity 0.2s;
             display: inline-block;
+            box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
         }
         .btn:hover {
-            opacity: 0.9;
+            opacity: 0.92;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background-color: var(--surface);
+            color: var(--text);
+            box-shadow: none;
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
         .features {
-            margin-top: 3rem;
+            margin-top: 3.5rem;
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.25rem;
             text-align: left;
         }
         .feature-card {
             background-color: var(--surface);
-            padding: 1.25rem;
-            border-radius: 12px;
+            padding: 1.35rem;
+            border-radius: 16.dp;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
         }
         .feature-card h3 {
             margin-top: 0;
             color: var(--text);
-            font-size: 1.1rem;
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
         }
         .feature-card p {
             font-size: 0.95rem;
+            color: var(--text-secondary);
             margin-bottom: 0;
+            line-height: 1.5;
         }
         footer {
             margin-top: 4rem;
@@ -89,31 +122,44 @@
 </head>
 <body>
     <div class="container">
-        <h1>Momentum</h1>
-        <p>A lightning-fast, zero-bloat task and habit tracker built with Jetpack Compose & Material 3. Designed around minimalism, speed, and satisfying haptic feedback.</p>
-        <a href="https://github.com/physicsnik/momentum" class="btn">View on GitHub</a>
+        <div class="badge">Version 1.4 Released</div>
+        <h1>DailyTick</h1>
+        <p class="subtitle">A lightning-fast, zero-bloat task and habit tracker built with Jetpack Compose & Material 3. Featuring a neural aesthetic, natural language date parsing, and 30-day planned scheduling.</p>
+
+        <div class="btn-group">
+            <a href="https://github.com/physicsnik/dailytick" class="btn">View on GitHub</a>
+            <a href="mailto:physicsnik@gmail.com?subject=DailyTick%20Feedback" class="btn btn-secondary">Send Feedback</a>
+        </div>
 
         <div class="features">
             <div class="feature-card">
-                <h3>⚡ Quick Add</h3>
-                <p>Natural language date parsing. Type "Buy milk tomorrow" and you're done.</p>
+                <h3>⚡ Natural Language Input</h3>
+                <p>Type "Buy milk tomorrow" or "Gym Friday" to schedule tasks instantly with automatic date parsing.</p>
             </div>
             <div class="feature-card">
-                <h3>✨ Tactile Feedback</h3>
-                <p>Satisfying haptic vibrations and smooth swipe gestures.</p>
+                <h3>📅 Planned 30-Day View</h3>
+                <p>Overview of recurring habits alongside scheduled upcoming tasks with full inline editing.</p>
             </div>
             <div class="feature-card">
-                <h3>🔥 Habit Streaks</h3>
-                <p>7-day consistency dots and streak counters to keep you motivated.</p>
+                <h3>🔥 Consistency & Streaks</h3>
+                <p>7-day minimal visual consistency dots and streak tracking to keep your momentum going.</p>
             </div>
             <div class="feature-card">
-                <h3>🖤 OLED True Black</h3>
-                <p>Custom theme modes and clean accent color presets.</p>
+                <h3>🖤 OLED & Neural Themes</h3>
+                <p>System, Light, Dark, and true OLED Black theme modes paired with customizable accent palettes.</p>
+            </div>
+            <div class="feature-card">
+                <h3>⭐ In-App Feedback & Rating</h3>
+                <p>Built-in quick feedback launcher and direct Play Store rating link inside Settings.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📱 Glance Home Screen Widget</h3>
+                <p>Check off tasks directly from your home screen with zero latency.</p>
             </div>
         </div>
 
         <footer>
-            Contact: <a href="mailto:physicsnik@gmail.com">physicsnik@gmail.com</a>
+            Built with ❤️ for productivity · Contact: <a href="mailto:physicsnik@gmail.com">physicsnik@gmail.com</a>
         </footer>
     </div>
 </body>

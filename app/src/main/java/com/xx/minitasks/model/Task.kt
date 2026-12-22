@@ -33,6 +33,12 @@ enum class HapticIntensity(val label: String) {
     STRONG("Strong")
 }
 
+enum class EndConditionType(val label: String) {
+    NEVER("Never"),
+    ON_DATE("On date"),
+    AFTER_COUNT("After count")
+}
+
 data class Task(
     val id: String = UUID.randomUUID().toString(),
     val title: String,
@@ -47,7 +53,10 @@ data class Task(
     val startDate: String? = null,
     val interval: Int = 1,
     val history: List<String> = emptyList(),
-    val completedDate: String? = null
+    val completedDate: String? = null,
+    val endType: EndConditionType = EndConditionType.NEVER,
+    val endDate: String? = null,
+    val endAfterCount: Int? = null
 ) {
     val isRecurring: Boolean get() = type.isRecurring
 }
@@ -59,5 +68,6 @@ data class AppSettings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val accentColor: AccentColor = AccentColor.INDIGO,
     val hapticIntensity: HapticIntensity = HapticIntensity.MEDIUM,
-    val showAds: Boolean = true
+    val showAds: Boolean = true,
+    val isFirstRun: Boolean = true
 )
