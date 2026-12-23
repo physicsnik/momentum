@@ -5,6 +5,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.VibrationEffect
 import android.os.Vibrator
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -220,6 +221,12 @@ fun TaskApp(repository: TaskRepository) {
         mutableStateOf(repository.refreshRecurringIfNeeded(repository.loadTasks(), settings))
     }
     var currentScreen by remember { mutableStateOf(Screen.TODAY) }
+
+    if (currentScreen != Screen.TODAY) {
+        BackHandler {
+            currentScreen = Screen.TODAY
+        }
+    }
 
     if (settings.isFirstRun) {
         QuickWalkthroughDialog(
