@@ -26,7 +26,7 @@ class TaskRepository(context: Context) {
         private const val KEY_THEME_MODE = "theme_mode"
         private const val KEY_ACCENT_COLOR = "accent_color"
         private const val KEY_HAPTIC_INTENSITY = "haptic_intensity"
-        private const val KEY_SHOW_ADS = "show_ads"
+        private const val KEY_SHOW_ADS = "show_ads_v2"
         private const val KEY_FIRST_RUN = "is_first_run"
         private const val KEY_LAST_ACTIVE_DATE = "last_active_date"
     }
