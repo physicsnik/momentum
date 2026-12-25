@@ -1760,6 +1760,7 @@ private fun SettingsContent(
     var showImportDialog by remember { mutableStateOf(false) }
     var importText by remember { mutableStateOf("") }
     var statusMessage by remember { mutableStateOf<String?>(null) }
+    var starClickCount by remember { mutableIntStateOf(0) }
 
     if (showImportDialog) {
         AlertDialog(
@@ -1900,26 +1901,6 @@ private fun SettingsContent(
         }
 
         item {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Column(modifier = Modifier.weight(1f)) {
-                    Text("Show banner ads", style = MaterialTheme.typography.bodyLarge)
-                    Text(
-                        "Display top banner ads (disabled for ad-free experience)",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-                Switch(
-                    checked = settings.showAds,
-                    onCheckedChange = { onUpdate(settings.copy(showAds = it)) }
-                )
-            }
-        }
-
-        item {
             Column {
                 Text(
                     "Daily reset hour: ${settings.resetHour}:00",
@@ -2035,7 +2016,19 @@ private fun SettingsContent(
                         Surface(
                             shape = CircleShape,
                             color = MaterialTheme.colorScheme.primary.copy(alpha = 0.2f),
-                            modifier = Modifier.size(40.dp)
+                            modifier = Modifier
+                                .size(40.dp)
+                                .clickable {
+                                    val newCount = starClickCount + 1
+                                    if (newCount >= 5) {
+                                        val newShowAds = !settings.showAds
+                                        onUpdate(settings.copy(showAds = newShowAds))
+                                        statusMessage = if (newShowAds) "Banner ads enabled" else "Banner ads disabled"
+                                        starClickCount = 0
+                                    } else {
+                                        starClickCount = newCount
+                                    }
+                                }
                         ) {
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
@@ -2048,7 +2041,7 @@ private fun SettingsContent(
                         }
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
-                                "Enjoying DailyTick?",
+                                "Enjoying Momentum?",
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
                                 color = MaterialTheme.colorScheme.onSurface
